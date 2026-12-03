@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galadirel — a living moodboard for your Mac desktop</title>
+<meta name="description" content="Galadirel turns a folder of images into a moodboard you arrange on your Mac, then sets it as your desktop background behind your icons.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+  :root {
+    --bg: #141416; --panel: #1e1e21; --line: #2e2e33; --text: #ececef; --muted: #a2a2ab;
+    --accent: #d9dde6; --button: #f2f3f6; --button-text: #141416;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { text-align: center; padding: 72px 0 40px; }
+  header img.icon { width: 148px; height: 148px; }
+  h1 { font-size: 52px; line-height: 1.1; margin: 12px 0 8px; letter-spacing: -0.02em; }
+  .tagline { font-size: 22px; color: var(--muted); margin: 0 auto; max-width: 640px; }
+  .inspired { margin: 18px auto 0; max-width: 620px; color: var(--muted); font-style: italic; }
+  .cta { margin: 32px 0 10px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .button {
+    display: inline-block; padding: 13px 26px; border-radius: 999px; font-weight: 600; text-decoration: none;
+    background: var(--button); color: var(--button-text);
+  }
+  .button.secondary { background: transparent; color: var(--text); border: 1px solid var(--line); }
+  .small { font-size: 14px; color: var(--muted); }
+  figure { margin: 48px 0 0; }
+  figure img {
+    display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line);
+  }
+  figcaption { text-align: center; font-size: 15px; color: var(--muted); margin-top: 10px; }
+  section { padding: 56px 0 0; }
+  h2 { font-size: 30px; margin: 0 0 18px; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  ol.steps { padding-left: 22px; }
+  ol.steps li { margin-bottom: 10px; }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 15px; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; }
+  pre code { border: 0; padding: 0; background: none; }
+  footer { padding: 64px 0 48px; text-align: center; color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) {
+    header { padding-top: 44px; }
+    header img.icon { width: 112px; height: 112px; }
+    h1 { font-size: 40px; }
+    .tagline { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="img/icon.png" alt="Galadirel icon: a silver circlet with a star">
+    <h1>Galadirel</h1>
+    <p class="tagline">A living moodboard on your Mac desktop. Arrange your images, press Done, and the board becomes your background, behind your icons.</p>
+    <p class="inspired">Inspired by the photographer Bobby Doherty, as a way to have a living moodboard.</p>
+    <div class="cta">
+      <a class="button" href="https://github.com/spotdgtl/Galadirel/releases/latest/download/Galadirel.zip">Download for Mac</a>
+      <a class="button secondary" href="https://github.com/spotdgtl/Galadirel/releases">All releases</a>
+    </div>
+    <p class="small">Free · macOS 13 Ventura or later · Apple silicon and Intel</p>
+  </header>
+
+  <figure>
+    <img src="img/editing.png" alt="Galadirel while editing: the photo sidebar open on the left, photos arranged on the board, and the toolbar at the bottom" width="1800" height="1125">
+    <figcaption>Editing: point at the little tab on the screen edge and your folder’s photos slide out, ready to drag onto the board.</figcaption>
+  </figure>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>Point it at a folder</h3><p>Keep a folder of images on your Desktop. Whatever you drop into it shows up in Galadirel’s sidebar.</p></div>
+      <div class="card"><h3>Press Edit</h3><p>Drag photos onto the board, then move, resize, turn and layer them. The sidebar tucks itself away the moment you start dragging.</p></div>
+      <div class="card"><h3>Press Done</h3><p>The board becomes your desktop background, with your desktop icons in front, until you press Edit again.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you can do</h2>
+    <div class="grid">
+      <div class="card"><h3>JPEG, PNG, GIF, TIFF, HEIC</h3><p>Transparent PNGs stay transparent: cut-outs sit straight on the board.</p></div>
+      <div class="card"><h3>Turn images any way</h3><p>A full 360°, freely or in quarter turns, so images can lie sideways.</p></div>
+      <div class="card"><h3>Text and drawing</h3><p>Add words and sketch with a pen, with their own colour, size and font settings. An eraser removes things with a click.</p></div>
+      <div class="card"><h3>Your board colour</h3><p>Pick any colour for the board, or put a picture of your own behind everything.</p></div>
+      <div class="card"><h3>One board per folder and screen</h3><p>Every folder keeps its own layout, and each display gets a board of its own.</p></div>
+      <div class="card"><h3>Undo everything</h3><p>⌘Z and ⇧⌘Z, snapping guides, and ⌘ to place freely.</p></div>
+    </div>
+  </section>
+
+  <figure>
+    <img src="img/board.png" alt="A finished board with photos, turned text and a pen stroke" width="1800" height="1125">
+    <figcaption>Text, a pen stroke and turned images on a board.</figcaption>
+  </figure>
+
+  <section>
+    <h2>Install</h2>
+    <ol class="steps">
+      <li>Download <strong>Galadirel.zip</strong> and open it to get <strong>Galadirel.app</strong>.</li>
+      <li>Move Galadirel to your Applications folder and open it.</li>
+      <li>Galadirel is signed but not notarized by Apple, so the first time macOS may say it can’t check it. Open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>. Or run this once in Terminal:
+        <pre><code>xattr -dr com.apple.quarantine /Applications/Galadirel.app</code></pre></li>
+      <li>Choose the folder that holds your moodboard images. Galadirel lives in the menu bar, under the circlet icon.</li>
+    </ol>
+    <p class="small">When you quit Galadirel, the board goes and your usual desktop picture comes back. To keep the board after quitting, turn on “Keep Board as Desktop Picture After Quitting” in the menu bar item.</p>
+  </section>
+
+  <footer>
+    Galadirel by <a href="https://spotdgtl.com">Spot Digital</a> · Inspired by Bobby Doherty
+  </footer>
+</div>
+</body>
+</html>
