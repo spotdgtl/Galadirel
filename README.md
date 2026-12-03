@@ -9,14 +9,13 @@
   Arrange your images, press Done, and the board becomes your desktop background, behind your icons.
 </p>
 
+<p align="center"><i>Inspired by the photographer Bobby Doherty</i></p>
+
 <p align="center">
-  <a href="https://github.com/spotdgtl/Galadirel/releases/latest/download/Galadirel.zip"><b>⬇ Download for Mac</b></a>
-  &nbsp;·&nbsp; macOS 13 or later &nbsp;·&nbsp; Apple silicon and Intel &nbsp;·&nbsp; Free
+  <a href="https://github.com/spotdgtl/Galadirel/releases/latest/download/Galadirel.zip"><b>Download for Mac</b></a>
 </p>
 
-<p align="center"><i>Inspired by the photographer Bobby Doherty, as a way to have a living moodboard.</i></p>
-
-![A Mac desktop with a Galadirel moodboard as its background: paintings, prints and objects arranged over a patterned wallpaper, with folder icons in front](images/desktop.jpg)
+![A Mac desktop with a Galadirel moodboard as its background: still-life photos arranged over a night-city wallpaper, with folder icons in front](images/desktop.jpg)
 
 ## How it works
 
@@ -24,7 +23,7 @@
 2. **Press Edit.** Point at the little tab on the screen edge and your photos slide out. Drag them onto the board, then move, resize, turn and layer them. The sidebar tucks itself away the moment you start dragging.
 3. **Press Done.** The board becomes your desktop background, with your folders and files in front, until you press Edit again.
 
-![Editing a board: the see-through photo sidebar on the left, images on the board, and the toolbar at the bottom](images/editing.png)
+![Editing a board: the see-through photo sidebar on the left, photos on the board over a night-city background picture, and the toolbar at the bottom](images/editing.jpg)
 
 ## What you can do
 
@@ -50,9 +49,13 @@
 
 When Galadirel quits, the board goes and your usual desktop picture comes back. To keep the board after quitting, turn on **Keep Board as Desktop Picture After Quitting** in the menu bar item.
 
+## Requirements
+
+macOS 13 Ventura or later, on Apple silicon or Intel. Free.
+
 ## Picture credits
 
-The artworks in the desktop picture above are public domain, from the [Art Institute of Chicago](https://www.artic.edu/open-access) open-access collection (CC0): William Morris, *Peacock and Dragon* (wallpaper); Henri Matisse, *Apples*; Théophile-Alexandre Steinlen, *Winter: Cat on a Cushion*; Vincent van Gogh, *The Bedroom*; Édouard Manet, *Fish (Still Life)*; Jacob & Josef Kohn, *Rocking Chair*; Moche, *Frog Vessel*; Johann Joachim Kändler, *King Vulture*; Joseon-dynasty Korea, *Moon Jar*.
+The photos above are free to use (CC0 or public domain), found through [Openverse](https://openverse.org): green apples by GeorgeTan#5; tulips and a dahlia by Kelly Ishmael; a fried egg by Pawel Kadysz; lemons by Thad Zajdowicz; a vase on a blue table by PICSELI; candles by richardhe51067; beach chairs by Aaron Burden; oranges by Agnieszka Bladzik; a cat by Burnt Pineapple Productions; and the night city by Justin Hamilton.
 
 ---
 
