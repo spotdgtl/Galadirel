@@ -15,7 +15,7 @@
   <a href="https://github.com/spotdgtl/Galadirel/releases/latest/download/Galadirel.zip"><b>Download for Mac</b></a>
 </p>
 
-![A Mac desktop with a Galadirel moodboard as its background: still-life photos arranged over a night-city wallpaper, with folder icons in front](images/desktop.jpg)
+![A Mac desktop with a Galadirel moodboard as its background: paintings, prints and objects arranged over a patterned wallpaper, with folder icons in front](images/desktop.jpg)
 
 ## How it works
 
@@ -23,7 +23,7 @@
 2. **Press Edit.** Point at the little tab on the screen edge and your photos slide out. Drag them onto the board, then move, resize, turn and layer them. The sidebar tucks itself away the moment you start dragging.
 3. **Press Done.** The board becomes your desktop background, with your folders and files in front, until you press Edit again.
 
-![Editing a board: the see-through photo sidebar on the left, photos on the board over a night-city background picture, and the toolbar at the bottom](images/editing.jpg)
+![Editing a board: the see-through photo sidebar on the left, artworks on the board over a patterned background picture, and the toolbar at the bottom](images/editing.jpg)
 
 ## What you can do
 
@@ -55,7 +55,7 @@ macOS 13 Ventura or later, on Apple silicon or Intel. Free.
 
 ## Picture credits
 
-The photos above are free to use (CC0 or public domain), found through [Openverse](https://openverse.org): green apples by GeorgeTan#5; tulips and a dahlia by Kelly Ishmael; a fried egg by Pawel Kadysz; lemons by Thad Zajdowicz; a vase on a blue table by PICSELI; candles by richardhe51067; beach chairs by Aaron Burden; oranges by Agnieszka Bladzik; a cat by Burnt Pineapple Productions; and the night city by Justin Hamilton.
+The artworks in the pictures above are public domain, from the [Art Institute of Chicago](https://www.artic.edu/open-access) open-access collection (CC0): William Morris, *Peacock and Dragon* (wallpaper); Henri Matisse, *Apples*; Théophile-Alexandre Steinlen, *Winter: Cat on a Cushion*; Vincent van Gogh, *The Bedroom*; Édouard Manet, *Fish (Still Life)*; Katsushika Hokusai, *Women and Children Viewing the Fireworks*; James McNeill Whistler, *Nocturne: Blue and Gold—Southampton Water*; Jacob & Josef Kohn, *Rocking Chair*; Moche, *Frog Vessel*; Johann Joachim Kändler, *King Vulture*; Joseon-dynasty Korea, *Moon Jar*.
 
 ---
 
