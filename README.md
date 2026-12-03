@@ -15,7 +15,7 @@
   <a href="https://github.com/spotdgtl/Galadirel/releases/latest/download/Galadirel.zip"><b>Download for Mac</b></a>
 </p>
 
-![A Mac desktop with a Galadirel moodboard as its background: paintings, prints and objects arranged over a patterned wallpaper, with folder icons in front](images/desktop.jpg)
+![A Mac desktop with a Galadirel moodboard as its background: paintings, prints and objects arranged over a patterned wallpaper, with folder icons in front](images/desktop-board.jpg)
 
 ## How it works
 
@@ -23,7 +23,7 @@
 2. **Press Edit.** Point at the little tab on the screen edge and your photos slide out. Drag them onto the board, then move, resize, turn and layer them. The sidebar tucks itself away the moment you start dragging.
 3. **Press Done.** The board becomes your desktop background, with your folders and files in front, until you press Edit again.
 
-![Editing a board: the see-through photo sidebar on the left, artworks on the board over a patterned background picture, and the toolbar at the bottom](images/editing.jpg)
+![Editing a board: the see-through photo sidebar on the left, artworks on the board over a patterned background picture, and the toolbar at the bottom](images/editing-board.jpg)
 
 ## What you can do
 
